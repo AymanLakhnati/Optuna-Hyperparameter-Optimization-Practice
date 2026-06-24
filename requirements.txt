@@ -1,0 +1,7 @@
+optuna
+scikit-learn
+numpy
+pandas
+matplotlib
+xgboost
+plotly
